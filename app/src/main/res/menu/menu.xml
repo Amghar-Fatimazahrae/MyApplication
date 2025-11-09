@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <group >
+        <item
+            android:id="@+id/calc_standard"
+            android:title="@string/calc_standard"
+        />
+        <item
+            android:id="@+id/calc_scientifique"
+            android:title="@string/calc_scientifique" />
+        <item
+
+            android:id="@+id/Graphique"
+            android:title="@string/calc_graphique" />
+        <item
+            android:id="@+id/Programmeur"
+            android:title="@string/calc_programmeur" />
+        <item
+            android:id="@+id/Divise"
+            android:title="@string/calc_divise" />
+        <item
+            android:id="@+id/Volume"
+            android:title="@string/calc_volume" />
+        <item
+            android:id="@+id/Langueur"
+            android:title="@string/calc_longueur" />
+        <item
+            android:id="@+id/poid_et_masse"
+            android:title="@string/calc_poid_et_masse" />
+        <item
+            android:id="@+id/Temperature"
+            android:title="@string/calc_temperature" />
+    </group>
+</menu>
